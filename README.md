@@ -54,6 +54,3 @@ https://drive.google.com/file/d/1-Vie_VJgPgelSF15mxmsMN-2xfwh7B7a/view?usp=shari
 
 ## Team
 This project was developed as a university team project using Agile Scrum.
-
-## License
-This project is for educational purposes.
